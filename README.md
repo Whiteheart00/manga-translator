@@ -1,1 +1,1 @@
-# manga-translator
+# Manga_app
